@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de mapas</title>
+    <script type="module" src="../jq.js"></script>
+    <script type="module" src="./sistemaMapaMa.js"></script>
+    <style>
+        #mapa{
+            width: 100vw;
+            height: 100vh;
+        }
+
+        body:has(#telaCombate) #mapa {
+            position: fixed;
+            top: 0;
+            left: 0;
+
+            width: 65vw;
+            height: 100vh;
+
+            margin: 0;
+            overflow: auto;
+            box-sizing: border-box;
+
+            justify-content: safe center;
+            align-content: safe center;
+        }
+    </style>
+</head>
+<body>
+    <div id="mapa"></div>
+    
+</body>
+</html>
