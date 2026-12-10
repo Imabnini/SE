@@ -1,0 +1,47 @@
+Sistema de exploração:
+    dungeon 1 é uma escola destruída pelo ataque dos demonios
+    
+Sistema de mapa:
+    Macro: Mapa gerado por Grid, invisivel até que o jogador aperta em um botão, 
+    aparecendo por cima da tela, onde o personagem se move apenas em determinadas opções.
+    
+    Micro: Pequeno labirinto aleatório onde o personagem pode se mover (usado nas dungeons),
+    salas divididas em 3: sala com demonios (combate), sala com loot (itens de recompensa espalhados) 
+    e sala vazia (com chance de aparecer monstros quando o player faz uma ação dentro delas, 
+    sendo apenas dentro dessas salas que ele pode usar itens ou fazer ações fora de combate).
+
+    lostMedia-html-py e Julio: façam a fase 1, vc deve usar os elementos criados no micro Random
+    para te auxiliar, os andares não são constridos aleatúriamente, então precisa criar
+    cada um (5 no total), o Player começa em um beco e o caminho a frente dele deve conter
+    uma batalha obrigatória, o resto pode ser aleatório, no andar 1 as imagens precisam trocar para
+    a escola, no andar 2 eles devem entrar em uma sala de professores (escolhe um local e define que é
+    ali a sala), e lá precisa ter uma luta com mini boss (sendo o unico de toda a Dumgeon), no andar 5 eles 
+    devem entrar na sala do "finalBoss". As escadas devem ficar no mesmo lugar em todos os andares, uma pra subir 
+    e uma pra descer, a entrada e a saida dos fundos devem estar pré definidas.
+
+Sistema de combate:
+    mecânica mãe: press turns de MegaTen como em SMT III Nocturne
+    party size: 4
+    afinidades: Cortante, Contundente, Perfurante, Fogo, Gelo, Raio, Vento, Luz, Trevas
+    Personagens: Cada um deve ter sua const com suas propriedades iguais
+    party: deve ser uma só const que possa ser relacionada aos Personagens
+    skills: Devem ter sua própria const com Array pra definir suas caracteristicas
+    skill de Personagens: 8 por personagem, relacionada à const de skills
+    press turn: no máximo 4 de personagem e 4 de possiveis skills
+
+    lembretes:
+        Mágico não crita.
+        Chance de acerto deve ser baseado no modificador de precisão/evasão, agilidade e sorte, de ambos
+        Não pode deixar de usar parâmetro.
+        Você vai precisar verificar se o oponente tomou dano ou se absorveu ou repeliu, aí cê dá seus pulos
+        em como fazer isso.
+
+        0 dano seja miss ou null é -2 ações invés de 1.
+        Absorver ou repelir zera ações.
+        Normal perde só 1.
+        Fraqueza ou crítico causam -1 ação, +1 ação de pressão.
+
+Sistema SL:
+    Ranks: 1 a 10
+    exp p/rank: 100
+    PS: deixar pra depois, Juan

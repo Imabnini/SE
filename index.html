@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <script src="jq.js"></script>
+    <script type="module" src="mMenu.js"></script>
+    <style> 
+        *{  /*  define que os elementos só vão usar o tamanho definido pelo css,
+                a borda e o padding vão fazer parte do tamanho definido
+            */
+            box-sizing: border-box;
+        }
+        html, body{
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            cursor: url("Imagens/designs/cursor.png"), auto;
+        }
+        img{
+            width: 100%;
+            height: 100%;
+        }
+        .btnMenu{
+            background-color: aqua;
+            color: black;
+            border: 2px solid rgb(0, 194, 194);
+        }
+        .btnMenu:hover{
+            cursor: url("Imagens/designs/Pointer.gif"), auto;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div id="jogo">
+        <div class="titulo">Soul Enhancer</div>
+        <button class="btnMenu" id="newHS">Novo jogo</button>
+        <button class="btnMenu" id="loadSV">Continuar</button>
+    </div>
+    <div id="mapa"></div>
+</body>
+
+</html>
